@@ -1,0 +1,35 @@
+﻿<%@ Master Language="C#" AutoEventWireup="true" CodeBehind="todo.Master.cs" Inherits="todo.Site" %>
+
+<!DOCTYPE html>
+
+<html>
+<head runat="server">
+<meta http-equiv="Content-Type" content="text/html; charset=utf-8"/>
+    <title></title>
+    <asp:ContentPlaceHolder ID="head" runat="server">
+    </asp:ContentPlaceHolder>
+
+</head>
+<body>
+    <form id="form1" runat="server">
+        <div>
+            <div>
+                <asp:Label ID="baslik" runat="server" Font-Bold="True" Font-Size="XX-Large" Text="To - Do List" Font-Names="Arial" ForeColor="#333333"></asp:Label>
+            </div>
+            
+            <asp:Menu ID="menu" runat="server" Orientation="Horizontal" Font-Names="Arial" Font-Size="Medium" ForeColor="#333333">
+                <Items>
+                    <asp:MenuItem NavigateUrl="~/AnaSayfa.aspx" Text="Ana Sayfa" Value="Ana Sayfa"></asp:MenuItem>
+                    <asp:MenuItem NavigateUrl="~/GorevEkle.aspx" Text="Görev Ekle" Value="Görev Ekle"></asp:MenuItem>
+                    <asp:MenuItem NavigateUrl="~/Gorevler.aspx" Text="Görevlerim" Value="Görevlerim"></asp:MenuItem>
+                    <asp:MenuItem NavigateUrl="~/Raporlar.aspx" Text="Raporlar" Value="Raporlar"></asp:MenuItem>
+                </Items>
+                <StaticMenuItemStyle HorizontalPadding="10px" VerticalPadding="5px" />
+            </asp:Menu>
+            <br />
+            <asp:ContentPlaceHolder ID="ContentPlaceHolder1" runat="server">
+            </asp:ContentPlaceHolder>
+        </div>
+    </form>
+</body>
+</html>
